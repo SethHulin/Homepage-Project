@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio — Bare Bones Grid</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="section hero container">
+    <div class="hero__photo skeleton"><img class="hero__photo" src="assets/hero-pic.png"></div>
+    <div class="hero__about card">
+        <h1>About me</h1>
+        <p>I’m a creative developer with a background in design and storytelling, focused on building interfaces that feel as good as they look. My work blends clean layout systems, accessible code, and subtle motion to create memorable user experiences. I started with design, moved into front-end development through The Odin Project, and now combine both to craft cohesive digital brands. When I’m not coding, I’m usually sketching layouts, fine-tuning CSS grids, or learning new ways to make the web feel smoother.</p>
+    </div>
+</header>
+
+<main>
+    <section class="section container">
+        <h2 class="section__title">My work</h2>
+        <div class="grid-12 work">
+            <!-- repeat this card 6x -->
+            <article class="card work__card">
+                <div class="shot skeleton"><img src="assets/battleship.png"></div>
+                <div class="work__meta">
+                    <h3>Battleship</h3>
+                    <p>The classic board game complete with smart AI opponent</p>
+                </div>
+            </article>
+
+            <article class="card work__card"><div class="shot skeleton"><img src="assets/todo-list.png" alt="To Do List"> </div><div class="work__meta"><h3>To Do List</h3><p>A to do list app that can organize tasks into projects</p></div></article>
+            <article class="card work__card"><div class="shot skeleton"><img src="assets/tic-tac-toe.png" alt="Tic Tac Toe"></div><div class="work__meta"><h3>Tic Tac Toe</h3><p>Simple Tic Tac Toe App</p></div></article>
+            <article class="card work__card"><div class="shot skeleton"><img src="assets/weather.png" alt="Weather"></div><div class="work__meta"><h3>Weather API</h3><p>A weather app that gets the current weather in any city in the world</p></div></article>
+            <article class="card work__card"><div class="shot skeleton"><img src="assets/pinpoint.png" alt="Pinpoint Website"></div><div class="work__meta"><h3>Pinpoint Website</h3><p>An executive coaching website</p></div></article>
+            <article class="card work__card"><div class="shot skeleton"><img src="assets/bredcrum.png" alt="BredCrum Website"></div><div class="work__meta"><h3>BredCrum Website</h3><p>The website for my personal creative studio</p></div></article>
+        </div>
+    </section>
+</main>
+
+<footer class="section contact container">
+    <div class="contact__copy card">
+        <h2>Contact me</h2>
+        <p>Please get in touch if you think our work could be mutually beneficial!</p>
+        <address>
+            <div>1234 Random Road</div>
+            <div>Random Town, California 12345</div>
+            <div>555-555-5555</div>
+            <div>fake-email@gmail.com</div>
+        </address>
+    </div>
+    <div class="contact__photo"><img class="contact-photo" src="assets/about-me.png" alt="Me"></div>
+</footer>
+</body>
+</html>
